@@ -1,1 +1,0 @@
-Here is a step-by-step installation to help people who never installed python before.
