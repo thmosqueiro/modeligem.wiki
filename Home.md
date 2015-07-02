@@ -1,6 +1,8 @@
 ![MODELiGEM Logo](https://raw.githubusercontent.com/thmosqueiro/modeligem/master/extras/MODELIGEMlogo.jpg)
 
-This is the Wiki associated with our repository modeliGEM. Here you will find information about our material and the core software we have developed to simulate our synthetic system.
+This is the Wiki associated with our repository modeliGEM. Here you will find information about our material and the core software we have developed to simulate our synthetic system. All of our code is completely free, as in _free beer_ and as _in free will_. You can find our source files [here](https://github.com/thmosqueiro/modeligem).
+
+Below, we present a comprehensive guide through our material and code. Our main idea is to spread further several techniques on modeling and simulations for synthetic biology. If you have any comments, suggestions or critics, please do not hesitate contacting us. Let this community grow stronger!
 
 ## For users
 
@@ -15,8 +17,12 @@ This is the Wiki associated with our repository modeliGEM. Here you will find in
 * Stochastic modeling
 * Cell populations modeling
 
-
 **Our software**
 
 * Main documentation
 * Example
+
+
+## References
+
+If you are looking for good references on how to model biological systems, especially for synthetic biology, we have a list of papers and books that helped us during our learning.
