@@ -6,7 +6,7 @@
 References
 
 **Fundamentals**<br />
-[Data analysis]()<br />
+[Data analysis](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/Data_analysis.ipynb)<br />
 [Deterministic Modeling](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/Deterministic_Modeling_Repressilator.ipynb)<br />
 Stochastic modeling<br />
 Cell populations modeling
