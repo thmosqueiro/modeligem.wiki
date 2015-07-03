@@ -1,16 +1,13 @@
-**Introduction**
-
-[[Anaconda Tutorial (Windows)]]
+**Introduction**<br />
+[[Anaconda Tutorial (Windows)]]<br />
 [Python Introduction](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/Python_Intro.ipynb)
 
-**Fundamentals**
-
-[Data analysis]()
-[Deterministic Modeling](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/Deterministic_Modeling_Repressilator.ipynb)
-Stochastic modeling
+**Fundamentals**<br />
+[Data analysis]()<br />
+[Deterministic Modeling](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/Deterministic_Modeling_Repressilator.ipynb)<br />
+Stochastic modeling<br />
 Cell populations modeling
 
-**Our software**
-
-Main documentation
+**Our software**<br />
+Main documentation<br />
 Example
