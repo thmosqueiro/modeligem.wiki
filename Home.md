@@ -4,6 +4,8 @@ This is the Wiki associated with our repository modeliGEM. Here you will find in
 
 Below, we present a comprehensive guide through our material and code. Our main idea is to spread further several techniques on modeling and simulations for synthetic biology. If you have any comments, suggestions or critics, please do not hesitate contacting us. Let this community grow stronger!
 
+For more information on our Team: https://www.facebook.com/brasilusp
+
 ## For users
 
 **Need help with Python?**
