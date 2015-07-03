@@ -1,1 +1,0 @@
-<img align="right" src="https://raw.githubusercontent.com/thmosqueiro/modeligem/master/extras/MODELIGEMlogo.jpg" height="100"/>
