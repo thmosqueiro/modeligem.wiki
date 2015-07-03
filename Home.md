@@ -28,3 +28,6 @@ For more information on our Team: https://www.facebook.com/brasilusp
 ## References
 
 If you are looking for good references on how to model biological systems, especially for synthetic biology, we have a list of papers and books that helped us during our learning.
+
+
+<img align="right" src="https://raw.githubusercontent.com/thmosqueiro/modeligem/master/extras/MODELIGEMlogo.jpg" height="100"/>
