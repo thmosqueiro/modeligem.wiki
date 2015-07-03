@@ -2,6 +2,7 @@ Here is a step-by-step installation to help people who's never installed Python 
 
 According to Continuum's website: "Anaconda is a completely free Python distribution (including for commercial use and redistribution). It includes over 195 of the most popular Python packages for science, math, engineering, data analysis."
 
+Thanks to **[jaquejbrito](https://github.com/jaquejbrito)** for the screenshots!
 
 ## Downloading
 
