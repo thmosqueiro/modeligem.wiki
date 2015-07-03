@@ -1,4 +1,4 @@
-<img align="right" src="https://raw.githubusercontent.com/thmosqueiro/modeligem/master/extras/mascote_modeligem2.png" height="256" width="256" />
+<img align="right" src="https://raw.githubusercontent.com/thmosqueiro/modeligem/master/extras/mascote_modeligem2.png" height="256" />
 
 This is the Wiki associated with our repository modeliGEM. Here you will find information about our material and the core software we have developed to simulate our synthetic system. All of our code is completely free, as in _free beer_ and as _in free will_. You can find our source files [here](https://github.com/thmosqueiro/modeligem).
 
