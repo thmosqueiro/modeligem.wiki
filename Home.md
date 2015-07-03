@@ -9,7 +9,7 @@ For more information on our Team: https://www.facebook.com/brasilusp
 ## For users
 
 **Need help with Python?**
-* Our methodology
+* [[Our methodology]] - A quick overview on how we are tackling our problems and the philosophy behind it.
 * [[Installing Python with Anaconda (Windows)]] - A tutorial to help anyone installing Anaconda Python distribution, from Continuum Analytics, on Windows.
 * [Python Introduction](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/Python_Intro.ipynb) - We have prepared a brief introduction to Python language and ipython notebooks.
 
