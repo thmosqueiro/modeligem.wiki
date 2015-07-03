@@ -14,7 +14,7 @@ For more information on our Team: https://www.facebook.com/brasilusp
 
 **Python for Synthetic Biology**
 
-* [Data analysis]() - We will fit some data using scipy and scikit-learn.
+* [Data analysis](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/Data_analysis.ipynb) - We will fit some data using scipy and scikit-learn.
 * [Deterministic Modeling](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/Deterministic_Modeling_Repressilator.ipynb) - Using dynamical systems, we model and numerically solve gene expression.
 * Stochastic modeling
 * Cell populations modeling
