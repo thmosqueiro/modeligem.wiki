@@ -1,6 +1,6 @@
 <img align="right" src="https://raw.githubusercontent.com/thmosqueiro/modeligem/master/extras/mascote_modeligem2.png" height="256" />
 
-This is a complimentary wiki, associated with our repository modeliGEM, for iGEM competition. Visit our [iGEM page here!](http://2015.igem.org/Team:Brasil-USP). Here you will find information about our material and the core software we have developed to simulate our synthetic system. All of our code is completely free, as in _free beer_ and as _in free will_. You can find our source files [here](https://github.com/thmosqueiro/modeligem).
+This is a complimentary wiki, associated with our repository modeliGEM, for iGEM competition. Visit our [iGEM page here!](http://2015.igem.org/Team:Brasil-USP) Here you will find information about our material and the core software we have developed to simulate our synthetic system. All of our code is completely free, as in _free beer_ and as _in free will_. You can find our source files [here](https://github.com/thmosqueiro/modeligem).
 
 Below, we present a comprehensive guide through our material and code. Our main idea is to spread further several techniques on modeling and simulations for synthetic biology. If you have any comments, suggestions or critics, please do not hesitate contacting us. Let this community grow stronger!
 
