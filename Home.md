@@ -20,11 +20,16 @@ For more information on our Team: https://www.facebook.com/brasilusp
 * Stochastic modeling
 * Cell populations modeling
 
-** Interlab Studies **
+**Interlab Studies**
 
 * [Data analysis](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/DataAnalysis/Interlab/Interlab.ipynb)
 * [Submited data](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/DataAnalysis/Interlab/Interlab%20-%20Form%20fields.ipynb)
 * [Displaying raw data](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/DataAnalysis/Interlab/Displaying%20raw%20data.ipynb)
+
+**Bioinformatics**
+
+* [[Promoter Tests]] - we have performed tests to try and check how three different promoters behave.
+* [[Exportation tests]] - .
 
 **Our software**
 
