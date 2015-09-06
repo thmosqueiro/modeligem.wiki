@@ -31,6 +31,7 @@ For more information on our Team: https://www.facebook.com/brasilusp
 * [Simple calibration experiment](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/DataAnalysis/Exp17072015_sampleKI2014/CalTest.ipynb)
 * [[Promoter Tests]] - we have performed tests to try and check how three different promoters behave.
 * [[Exportation tests]] - .
+* [[K8 tests]]
 
 **Our software**
 
