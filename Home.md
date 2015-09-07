@@ -12,6 +12,7 @@ For more information on our Team: https://www.facebook.com/brasilusp
 * [[Our methodology]] - A quick overview on how we are tackling our problems and the philosophy behind it.
 * [[Installing Python with Anaconda (Windows)]] - A tutorial to help anyone installing Anaconda Python distribution, from Continuum Analytics, on Windows.
 * [Python Introduction](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/Python_Intro.ipynb) - We have prepared a brief introduction to Python language and ipython notebooks.
+* Extra: [Women in Science](http://nbviewer.ipython.org/github/thmosqueiro/modeligem/blob/master/notebooks/Women%20In%20Sciente/Analyzing%20the%20data.ipynb) data analysis.
 
 **Python for Synthetic Biology**
 
